@@ -1,5 +1,5 @@
 context:
-  version: "3.11.1"
+  version: "3.12.0"
 
 package:
   name: napi-rs-cli
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/@napi-rs/cli/-/cli-${{ version }}.tgz
-  sha256: 7b3e6a3b87ba1cd419d0c720d4a21e82574e3f96614410ce2396ceec26d97c11
+  sha256: b85ef43cd39e69fa241e1608346bdba48167c915b5639827d3eb272982d5d353
 
 build:
   noarch: generic
